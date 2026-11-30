@@ -53,7 +53,8 @@
       "attal-gabriel": { "option": "baisse-charges", "proposition": "attal-travail-01" },
       "tondelier-marine": { "option": "hausse-legale-smic", "proposition": "tondelier-salaires-01" },
       "hollande-francois": { "option": "baisse-charges", "proposition": "hollande-salaires-01" },
-      "kazib-anasse": { "option": "hausse-legale-smic", "proposition": "kazib-travail-salaires-01" }
+      "kazib-anasse": { "option": "hausse-legale-smic", "proposition": "kazib-travail-salaires-01" },
+      "le-maire-bruno": { "option": "baisse-charges", "proposition": "le-maire-salaires-01" }
     }
   },
   {

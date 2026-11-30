@@ -69,11 +69,12 @@
     "candidat": "glucksmann-raphael",
     "theme": "ecologie",
     "titre": "Plan de 200 milliards d'euros d'investissements publics pour la sortie des énergies fossiles",
-    "resume": "Annonce, le 9 novembre 2026, un plan de 200 milliards d'euros d'investissements publics sur le quinquennat pour financer son projet de « révolution écologique » et engager la « sortie des énergies fossiles », avec pour objectifs la neutralité carbone en 2050 et la stabilisation de la dette à l'horizon 2032. Il a présenté le même jour les « 100 premiers jours » de ce projet.",
-    "citation": "sortie des énergies fossiles",
-    "chiffrage": "200 Md€ d'investissements publics sur le quinquennat (montant annoncé par le candidat)",
-    "statut_verification": "source-media",
+    "resume": "Propose d'investir 200 milliards d'euros d'argent public sur la durée du quinquennat pour une « révolution pour sortir des énergies fossiles », avec pour objectifs la neutralité carbone en 2050 et la stabilisation de la dette en 2032. Mesure présentée le 9 novembre 2026 avec les « 100 premiers jours » de ce projet.",
+    "citation": "Nous investirons, sur la durée du quinquennat, 200 milliards d'euros d'argent public.",
+    "chiffrage": "200 Md€ d'investissements publics sur cinq ans (montant annoncé par le candidat)",
+    "statut_verification": "source-primaire",
     "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" },
       { "titre": "Présidentielle : Glucksmann promet 200 milliards d'euros pour la sortie des énergies fossiles", "url": "https://www.france24.com/fr/france/20261109-pr%C3%A9sidentielle-glucksmann-promet-200-milliards-euros-sortie-%C3%A9nergies-fossiles", "editeur": "France 24", "type": "media", "consulte_le": "2026-11-09" }
     ]
   },
@@ -81,13 +82,80 @@
     "id": "glucksmann-institutions-01",
     "candidat": "glucksmann-raphael",
     "theme": "institutions",
-    "titre": "Inscrire le principe d'une « République écologique » dans la Constitution",
-    "resume": "Propose de proclamer « l'état d'urgence écologique », d'inscrire le principe d'une « République écologique » dans la Constitution et d'adopter une « loi de programmation écologique ». Mesures présentées le 9 novembre 2026.",
-    "citation": "République écologique",
+    "titre": "Déclarer l'état d'urgence écologique et inscrire l'écologie dans la Constitution",
+    "resume": "Propose de déclarer « l'état d'urgence écologique » et de l'inscrire dans la Constitution. L'habitabilité de la planète deviendrait une « valeur juridique cardinale, comme l'égalité ou la liberté », et l'article 1er préciserait que la République « sera aussi écologique ». Propose une « loi de programmation écologique, sur le modèle de la loi de programmation militaire », qui encadrerait chaque loi de finances.",
+    "citation": "Nous déclarerons l'état d'urgence écologique et nous l'inscrirons dans la Constitution",
     "chiffrage": null,
-    "statut_verification": "source-media",
+    "statut_verification": "source-primaire",
     "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" },
       { "titre": "Présidentielle : Glucksmann promet 200 milliards d'euros pour la sortie des énergies fossiles", "url": "https://www.france24.com/fr/france/20261109-pr%C3%A9sidentielle-glucksmann-promet-200-milliards-euros-sortie-%C3%A9nergies-fossiles", "editeur": "France 24", "type": "media", "consulte_le": "2026-11-09" }
+    ]
+  },
+  {
+    "id": "glucksmann-fiscalite-02",
+    "candidat": "glucksmann-raphael",
+    "theme": "fiscalite",
+    "titre": "Contribution exceptionnelle sur les plus hauts patrimoines pour l'investissement climatique",
+    "resume": "Propose une « contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines », prélevée une année, dont le produit alimente un fonds dédié. Le livret déclare qu'elle « concernera une infime minorité de foyers » et rapportera 50 milliards d'euros ; il ne précise ni taux ni seuil. Batiweb, avec l'AFP, rapporte un taux de 5 % sur les patrimoines supérieurs à 100 millions d'euros, annoncé le 9 novembre 2026.",
+    "citation": "concernera une infime minorité de foyers, tout en haut de l'échelle des patrimoines, et rapportera 50 milliards d'euros",
+    "chiffrage": "50 Md€ de recettes (montant annoncé par le candidat)",
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" },
+      { "titre": "PAC, EnR... La « révolution écologique » selon Raphaël Glucksmann", "url": "https://www.batiweb.com/actualites/energie/glucksmann-plan-ecologique-200-milliards-49588", "editeur": "Batiweb (avec AFP)", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "glucksmann-ecologie-02",
+    "candidat": "glucksmann-raphael",
+    "theme": "ecologie",
+    "titre": "Doubler les capacités renouvelables et prolonger les réacteurs nucléaires existants",
+    "resume": "Propose un mix énergétique fondé sur « un déploiement massif des énergies renouvelables et la pérennisation de l'énergie nucléaire » : au moins doubler les capacités renouvelables d'ici 2035, par des contrats avec les régions ; prolonger et sécuriser les réacteurs existants ; rendre de nouveau indépendant le contrôle de la sûreté et de la sécurité nucléaire ; engager le retrait d'EDF, de Framatome et d'Orano des partenariats avec Rosatom.",
+    "citation": "Nous prolongerons et sécuriserons les réacteurs nucléaires existants.",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "glucksmann-ecologie-03",
+    "candidat": "glucksmann-raphael",
+    "theme": "ecologie",
+    "titre": "Chèque énergie de 500 euros et moratoire sur les taxes sur l'électricité",
+    "resume": "Propose « un chèque énergie de 500 euros pour six millions de familles » et de 200 euros pour dix millions de familles des classes moyennes, un moratoire sur les hausses de taxes sur l'électricité, et que le prix de l'électricité n'augmente pas plus vite que l'inflation.",
+    "citation": "un chèque énergie de 500 euros pour six millions de familles",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "glucksmann-ecologie-04",
+    "candidat": "glucksmann-raphael",
+    "theme": "ecologie",
+    "titre": "Leasing social d'un million de voitures électriques et d'un million de pompes à chaleur",
+    "resume": "Propose la location sociale d'« 1 million de voitures électriques sur 5 ans, à 100 € par mois et sans apport », dont 100 000 pour les aides à domicile en zone rurale, et d'« 1 million de pompes à chaleur à 1 € par jour ». Propose aussi un « Pass Mobilité Durable Jeunes à 1 euro par jour » pour les moins de 25 ans.",
+    "citation": "1 million de voitures électriques sur 5 ans, à 100 € par mois et sans apport",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "glucksmann-economie-01",
+    "candidat": "glucksmann-raphael",
+    "theme": "economie",
+    "titre": "Doubler le plafond du Livret A, fondu dans un « Livret de souveraineté écologique et sociale »",
+    "resume": "Propose de doubler le plafond du Livret A et de le fondre dans un « Livret de souveraineté écologique et sociale, rémunéré à 2,5 % », pour mobiliser l'épargne au service de la transition.",
+    "citation": "Livret de souveraineté écologique et sociale, rémunéré à 2,5 %",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Révolution pour sortir des énergies fossiles – Les premiers 100 jours – Première partie", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)", "type": "officiel", "consulte_le": "2026-11-30" }
     ]
   }
 ]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "le-maire-salaires-01",
+    "candidat": "le-maire-bruno",
+    "theme": "travail-salaires",
+    "titre": "Baisser les charges et relever la TVA de 3 points pour augmenter le salaire net",
+    "resume": "Propose de « réduire la place de l'Etat providence pour baisser les charges », en finançant la mesure par « l'augmentation de 3 points du taux de TVA », le triplement de la taxe sur les géants du numérique et la hausse des tarifs douaniers sur les produits carbonés importés en Europe. Déclare vouloir « récupérer 50 milliards d'euros pour les salariés », soit 200 euros net de plus par mois pour un salaire moyen, avec l'objectif de doubler le salaire médian, d'un peu plus de 2 000 à 4 000 euros par mois. Projet présenté le 12 novembre 2026.",
+    "citation": "récupérer 50 milliards d'euros pour les salariés, qui auront 200 euros net en plus par mois pour un salaire moyen",
+    "chiffrage": "50 Md€ rendus aux salariés, 200 € net par mois pour un salaire moyen (montants annoncés par Bruno Le Maire)",
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "le-maire-economie-01",
+    "candidat": "le-maire-bruno",
+    "theme": "economie",
+    "titre": "Mettre fin à l'emploi à vie dans la fonction publique, sauf fonctions régaliennes",
+    "resume": "Propose de « mettre fin à l'emploi à vie dans la fonction publique, en réservant l'emploi à vie pour les fonctions régaliennes ».",
+    "citation": "mettre fin à l'emploi à vie dans la fonction publique, en réservant l'emploi à vie pour les fonctions régaliennes",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "le-maire-travail-salaires-01",
+    "candidat": "le-maire-bruno",
+    "theme": "travail-salaires",
+    "titre": "Limiter à 12 mois l'indemnisation chômage des moins de 55 ans",
+    "resume": "Propose une « durée maximale d'indemnités chômage de 12 mois pour les moins de 55 ans ».",
+    "citation": "durée maximale d'indemnités chômage de 12 mois pour les moins de 55 ans",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "le-maire-institutions-01",
+    "candidat": "le-maire-bruno",
+    "theme": "institutions",
+    "titre": "Référendum d'initiative citoyenne à un million de signatures et consultations régulières par référendum",
+    "resume": "Propose un référendum d'initiative citoyenne déclenché lorsqu'un sujet réunit « un million de signatures », et la consultation régulière des Français par « une série de référendums », par exemple sur une « charte de l'immigration » ou sur la simplification du Code de l'environnement, du Code du travail et du Code de la construction.",
+    "citation": "un million de signatures",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "le-maire-institutions-02",
+    "candidat": "le-maire-bruno",
+    "theme": "institutions",
+    "titre": "Supprimer les départements et remplacer le 49.3 par une motion de censure constructive",
+    "resume": "Propose de supprimer les départements, « fusionnés avec les régions » ; d'instaurer une « motion de censure constructive », assortie d'« une solution alternative », en contrepartie de « l'abandon du 49.3 » ; de donner au ministre des Finances un « droit de véto sur les dépenses publiques » et de réduire le droit d'amendement des parlementaires sur le budget.",
+    "citation": "l'abandon du 49.3",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "le-maire-europe-01",
+    "candidat": "le-maire-bruno",
+    "theme": "europe-international",
+    "titre": "Une fédération d'États-nations à six en Europe",
+    "resume": "Propose « une fédération d'Etats-nations à six, France, Allemagne, Espagne, Italie, Pologne, Pays-Bas ».",
+    "citation": "une fédération d'Etats-nations à six",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  },
+  {
+    "id": "le-maire-securite-01",
+    "candidat": "le-maire-bruno",
+    "theme": "securite-justice",
+    "titre": "Responsabilité pénale dès 16 ans",
+    "resume": "Propose que la responsabilité pénale soit « engagée dès 16 ans ».",
+    "citation": "engagée dès 16 ans",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Fin de l'emploi à vie des fonctionnaires, hausse de la TVA et du salaire net, RIC, suppression du département et du 49.3 : le projet de Bruno Le Maire, non-candidat à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-30" }
+    ]
+  }
+]

@@ -2113,6 +2113,51 @@
     ]
   },
   {
+    "id": "glucksmann-institutions-02",
+    "candidat": "glucksmann-raphael",
+    "theme": "institutions",
+    "titre": "Supprimer le 49.3 et instaurer la proportionnelle aux législatives",
+    "resume": "Promet, lors de son meeting du 6 décembre 2026 à Paris, de supprimer l'article 49.3 et d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Propos rapportés par Public Sénat, sans citation directe du candidat sur ce point. Le programme complet est annoncé pour le début de l'année 2027.",
+    "citation": null,
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "« Jupiter c'est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+        "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+        "editeur": "Public Sénat",
+        "type": "media",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "glucksmann-salaires-01",
+    "candidat": "glucksmann-raphael",
+    "theme": "travail-salaires",
+    "titre": "Augmenter de 85 à 150 euros le revenu des salariés gagnant moins de 4 000 euros nets",
+    "resume": "Annonce, lors de son meeting du 6 décembre 2026 à Paris, une hausse des salaires de 85 à 150 euros pour les salariés touchant moins de 4 000 euros nets par mois (Public Sénat). Le simulateur publié par sa campagne calcule ce gain de revenu disponible à partir d'une « hausse du SMIC », de la CSG, de la prime d'activité et de l'impôt, pour un célibataire sans enfant ; ni le montant de la hausse du SMIC, ni le barème de CSG n'ont pu être lus. Le compte rendu de Public Sénat ne cite pas le candidat sur ce point.",
+    "citation": null,
+    "chiffrage": "85 à 150 € par mois selon le salaire, jusqu'à 4 000 € nets mensuels (montants annoncés par Raphaël Glucksmann)",
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "« Jupiter c'est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+        "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+        "editeur": "Public Sénat",
+        "type": "media",
+        "consulte_le": "2026-12-07"
+      },
+      {
+        "titre": "Méthodologie — Mon salaire avec Glucksmann",
+        "url": "https://monsalaire.glucks2027.fr/methodologie",
+        "editeur": "glucks2027.fr (Campagne de Raphaël Glucksmann)",
+        "type": "officiel",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "egger-institutions-01",
     "candidat": "egger-clara",
     "theme": "institutions",

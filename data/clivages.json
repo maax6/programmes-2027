@@ -273,6 +273,7 @@
       { "id": "financement-garanti", "label": "Le maintenir avec un financement dédié et garanti" }
     ],
     "positions": {
+      "zemmour-eric": { "option": "privatiser", "proposition": "zemmour-institutions-01" }
     }
   }
 ]

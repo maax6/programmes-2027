@@ -18,10 +18,10 @@ Un comparateur de programmes ne vaut que par sa fraîcheur. Ce document fixe le 
 | ~~Programme de Jean-Luc Mélenchon~~ | 6 novembre 2026 | *Paru.* Nouvelle édition de « L'Avenir en commun », 1 069 mesures annoncées ; texte ouvert le 16 novembre à `melenchon2027.fr/programme/livre/` (quinze chapitres sur vingt-trois), quinze entrées dont douze en `source-primaire` |
 | ~~Officialisation de Dominique de Villepin~~ | 20 novembre 2026 | *Fait.* Candidature annoncée en conférence de presse ; programme « Réussir à nouveau » (258 propositions annoncées) publié le même jour, lié depuis `villepin.fr` |
 | ~~Retrait de François Ruffin~~ | 21 novembre 2026 | *Fait.* Communiqué de retrait, sans soutien à un autre candidat ; statut « retire » |
-| Vote des adhérents des Écologistes sur la stratégie présidentielle | 10-13 décembre 2026 (annoncé) ; « prévu le 13 décembre » selon LCP le 23 novembre | Statut de Marine Tondelier |
-| Décision de François Hollande | décembre 2026 (annoncée), janvier 2027 selon LCP les 14 et 23 novembre ; « au mois de janvier ou février » selon CNews le 28 novembre (titre seul lu) | Statut candidat |
-| Décision de Xavier Bertrand | « d'ici la fin de l'année » selon LCP le 23 novembre | Statut candidat : le dépôt le porte « déclaré », LCP le range parmi ceux qui n'ont pas officialisé |
-| Examen par la Cour de cassation des QPC de Marine Le Pen | 16 décembre 2026 (RTL, cité par LCP le 23 novembre ; non lu) | Éligibilité de Marine Le Pen ; date de l'arrêt sur le pourvoi non établie par une source lue |
+| Vote des adhérents des Écologistes sur la stratégie présidentielle | 10-13 décembre 2026 (Euronews, 1er décembre ; LCP, mis à jour le 3 décembre) | Statut de Marine Tondelier. Le 30 novembre, elle annonce un accord avec LFI pour « faire campagne pour que Jean-Luc Mélenchon gagne » ; selon Euronews, elle ne serait plus candidate si les adhérents l'approuvent. Statut « conditionnel » maintenu jusqu'au résultat |
+| Décision de François Hollande | décembre 2026 (annoncée), janvier 2027 selon LCP les 14 et 23 novembre et le 3 décembre ; « au mois de janvier ou février » selon CNews le 28 novembre (titre seul lu) | Statut candidat |
+| Décision de Xavier Bertrand | « d'ici la fin de l'année » selon LCP les 23 novembre et 3 décembre | Statut candidat : le dépôt le porte « déclaré », LCP le range parmi ceux qui n'ont pas officialisé |
+| Examen par la Cour de cassation des QPC de Marine Le Pen | 16 décembre 2026 (RTL, cité par LCP les 23 novembre et 3 décembre ; L'Express, titre seul lu) | Éligibilité de Marine Le Pen ; date de l'arrêt sur le pourvoi non établie par une source lue |
 | Publication des programmes détaillés | hiver 2026-2027 (usage) | Pic de charge principal |
 | Période de recueil des parrainages | du lendemain du décret de convocation au 12 mars 2027, 18 h | Filtre décisif : 500 parrainages, 30 départements minimum, 10 % max par département |
 | Publication de la liste officielle par le Conseil constitutionnel | au plus tard le 26 mars 2027 | **Bascule** : passage des « prétendants » aux candidats officiels |
@@ -91,10 +91,11 @@ Chaque passe laisse une trace, même si elle ne change rien : un compte rendu da
 | Nicolas Dupont-Aignan | https://www.dupontaignan.fr/ |
 | Clara Egger | https://solutiondemocratique.fr/ |
 | Fabien Verdier | https://fabienverdier.fr/ |
-| Fabien Roussel | https://www.fabienroussel2027.fr/ |
+| Fabien Roussel | https://www.fabienroussel2027.fr/ (page « Nos propositions », vingt mesures, lue le 7 décembre 2026) |
 | Anasse Kazib | https://anasse2027.fr/ |
 | Raphaël Glucksmann | https://glucks2027.fr/ (livret « Révolution pour sortir des énergies fossiles », première partie, trouvé le 30 novembre 2026) |
 | Dominique de Villepin | https://villepin.fr/ (programme hébergé sur `lafrancehumaniste.fr/programme/reussir-a-nouveau/`) |
+| Teddy Riner | https://www.riner2027.fr/ (« La France Qu'on Veut » ; dix priorités en page d'accueil, trouvé le 7 décembre 2026) |
 
 **Sites de parti — à ne pas confondre avec les précédents**
 
@@ -116,7 +117,7 @@ Chaque passe laisse une trace, même si elle ne change rien : un compte rendu da
 
 **Chercher le site du candidat, pas seulement celui du parti.** C'est ainsi que `marinelepen.com` et `dupontaignan.fr` ont été trouvés le 10 août 2026, puis `marinetondelier.fr` le 5 septembre — trois fois la même erreur, sur des fiches qui portaient l'adresse du parti. La leçon est désormais l'étape 2 de la procédure, avec la liste nominative des fiches restant à examiner : une leçon qu'on écrit sans l'inscrire dans la procédure ne s'applique pas.
 
-**Les petites formations rendent plus que les grandes.** Leurs candidats publient des documents courts, signés et immédiatement exploitables — tracts, professions de foi, notes de blog, listes de mesures prioritaires. Quatre passes de suite, le gain de couverture est venu d'un site que le dépôt ne connaissait pas : `dupontaignan.fr` le 10 août, `lafrancehumaniste.fr` le 31 août, `marinetondelier.fr` et `fabienverdier.fr` le 5 septembre. Le 26 octobre, `fabienroussel2027.fr` a été trouvé, mais sa page d'accueil ne porte que des orientations et ses documents de campagne (PDF) n'ont pas pu être ouverts. Le 30 novembre, `glucks2027.fr` a été trouvé par un lien d'un article de presse spécialisée : c'est la première fois qu'un site inconnu donne un document de candidat majeur. Aucun candidat majeur n'a publié de document nouveau sur la même période. La veille des grands sites de campagne est le travail le moins rentable de la procédure ; elle reste nécessaire, elle ne doit pas être prioritaire.
+**Les petites formations rendent plus que les grandes.** Leurs candidats publient des documents courts, signés et immédiatement exploitables — tracts, professions de foi, notes de blog, listes de mesures prioritaires. Quatre passes de suite, le gain de couverture est venu d'un site que le dépôt ne connaissait pas : `dupontaignan.fr` le 10 août, `lafrancehumaniste.fr` le 31 août, `marinetondelier.fr` et `fabienverdier.fr` le 5 septembre. Le 26 octobre, `fabienroussel2027.fr` a été trouvé, mais sa page d'accueil ne porte que des orientations et ses documents de campagne (PDF) n'ont pas pu être ouverts. Le 30 novembre, `glucks2027.fr` a été trouvé par un lien d'un article de presse spécialisée : c'est la première fois qu'un site inconnu donne un document de candidat majeur. Aucun candidat majeur n'a publié de document nouveau sur la même période. Le 7 décembre, `riner2027.fr` a été trouvé (dix priorités), et la page « Nos propositions » de `fabienroussel2027.fr`, absente le 26 octobre, a fait passer Roussel de deux à douze entrées : la revisite d'un site déjà connu mais pauvre rend autant qu'un site inconnu. La veille des grands sites de campagne est le travail le moins rentable de la procédure ; elle reste nécessaire, elle ne doit pas être prioritaire.
 
 ### Sources à ne jamais utiliser
 
@@ -140,13 +141,13 @@ Priorités décroissantes, à traiter dès que les sources existent :
 5. **Candidats déclarés sans aucune entrée** — treize au 30 novembre 2026 : Arthaud, Batho, Bouamrane, Cazeneuve, Bertrand, Lisnard, Philippot, Asselineau, Mikolajczak, Lalanne, Becht, Labib, Branco. Cazeneuve est le cas le plus gênant : il s'exprime publiquement et régulièrement, mais sur des questions d'alliance que la règle 7 exclut.
 3 ter. **Dominique de Villepin** — programme « Réussir à nouveau » publié le 20 novembre 2026 : quatre parties, vingt-cinq chapitres, 258 propositions annoncées. Quatorze entrées au 23 novembre 2026, dont dix en `source-primaire` tirées des trois synthèses « en 20 propositions » (économie, justice sociale, institutions). Restent à ouvrir : les vingt-cinq pages de chapitre, la synthèse `programme/mesures.html`, et la seconde moitié de la page du programme. Les quatre entrées d'août, en `source-media`, sont à reprendre depuis le texte. Treize questions clés sur seize restent vides pour lui.
 6. **`clivages.json`** — 16 questions, objectif 30-40. Deux questions restent sous le seuil de deux positions et n'apparaissent qu'en zone de flou : `code-travail`, `accord-1968`.
-7. **Thèmes faibles** — au 30 novembre 2026, `logement`, `defense`, `sante` et `numerique-ia` : 5 entrées chacun ; `europe-international` : 6.
+7. **Thèmes faibles** — au 7 décembre 2026, `numerique-ia` : 5 entrées ; `logement` et `europe-international` : 6 ; `defense` : 7 ; `sante` : 8.
 8. **Raphaël Glucksmann** — site `glucks2027.fr` trouvé le 30 novembre 2026. Le livret écologique (« première partie ») est lu ; une seconde partie (eau, agriculture, pollution, santé, biodiversité) est annoncée « dans quelques semaines ». La page `glucks2027.fr/revolution-ecologique/` et le livret des cent premiers jours en version accessible restent à rapprocher. Les cinq entrées d'août à octobre restent en `source-media`.
 9. **Bruno Le Maire** — sept entrées en `source-media` tirées du compte rendu de Public Sénat (12 novembre 2026). Le document du projet n'a pas été trouvé.
 
 ### Déséquilibre de couverture
 
-Au 30 novembre 2026 : **168 propositions, 18 candidats documentés sur 43**, dont deux concentrent 36,3 % des entrées. Vingt-cinq candidats n'ont aucune entrée. Au 23 novembre : 156 propositions, 17 candidats, 39,1 %. Au 16 novembre : 146 propositions, 41,8 %. Au 26 octobre : 121 propositions, 14 candidats sur 39, 50,4 %.
+Au 7 décembre 2026 : **185 propositions, 18 candidats documentés sur 43**, dont deux concentrent 33,0 % des entrées. Vingt-cinq candidats n'ont aucune entrée. Au 30 novembre : 168 propositions, 36,3 %. Au 23 novembre : 156 propositions, 17 candidats, 39,1 %. Au 16 novembre : 146 propositions, 41,8 %. Au 26 octobre : 121 propositions, 14 candidats sur 39, 50,4 %.
 
 La part d'Attal et Philippe baisse depuis quatre passes — 63 %, puis 61,5 %, 58,4 %, 56,1 % et 50,4 % — et il faut être précis sur la cause, parce qu'elle commande la stratégie de veille. Elle ne baisse pas parce que les autres candidats majeurs se sont mis à publier : aucun ne l'a fait. Elle baisse parce que chaque passe a trouvé un document que le dépôt ignorait, sur un site de candidat modeste ou nouveau. La correction ne vient donc pas de la veille des grands sites de campagne, qui ne produit rien depuis le 27 août.
 

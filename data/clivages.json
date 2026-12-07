@@ -234,7 +234,8 @@
       "retailleau-bruno": { "option": "baisse-depense", "proposition": "retailleau-economie-01" },
       "le-pen-marine": { "option": "baisse-depense", "proposition": "le-pen-economie-01" },
       "villepin-dominique": { "option": "baisse-depense", "proposition": "villepin-economie-01" },
-      "hollande-francois": { "option": "hausse-prelevements", "proposition": "hollande-fiscalite-02" }
+      "hollande-francois": { "option": "hausse-prelevements", "proposition": "hollande-fiscalite-02" },
+      "riner-teddy": { "option": "baisse-depense", "proposition": "riner-economie-01" }
     }
   },
   {

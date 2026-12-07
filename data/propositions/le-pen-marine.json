@@ -77,5 +77,18 @@
     "sources": [
       { "titre": "Parcoursup: suppression, remplacement, réforme... Ce que proposent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-10-26" }
     ]
+  },
+  {
+    "id": "le-pen-institutions-01",
+    "candidat": "le-pen-marine",
+    "theme": "institutions",
+    "titre": "Un audiovisuel public moins « pléthorique »",
+    "resume": "Déclare « qu'une grande démocratie n'a pas besoin d'avoir un service […] public qui soit aussi pléthorique que celui que nous avons », et se dit « plus exigeante à l'égard des médias de service public » qu'à l'égard des médias privés. Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer, rapportés par Public Sénat ; aucune mesure chiffrée ni de privatisation n'est rapportée.",
+    "citation": "qu'une grande démocratie n'a pas besoin d'avoir un service […] public qui soit aussi pléthorique que celui que nous avons",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer", "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

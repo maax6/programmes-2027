@@ -60,5 +60,18 @@
     "sources": [
       { "titre": "Éric Zemmour annonce sa candidature à la présidentielle pour « conserver une France française »", "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise", "editeur": "Sud Radio (AFP)", "type": "media", "consulte_le": "2026-12-07" }
     ]
+  },
+  {
+    "id": "zemmour-institutions-01",
+    "candidat": "zemmour-eric",
+    "theme": "institutions",
+    "titre": "Privatiser entièrement l'audiovisuel public et supprimer l'Arcom",
+    "resume": "Propose la « privatisation totale du service public » de l'audiovisuel et la suppression de l'Arcom et des règles de temps de parole. Déclare que « la télévision publique est devenue plus que jamais une machine de propagande de la gauche ». Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer (Association de la presse présidentielle, LCP-Public Sénat).",
+    "citation": "privatisation totale du service public",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer", "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

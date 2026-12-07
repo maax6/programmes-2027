@@ -271,5 +271,18 @@
         "consulte_le": "2026-11-23"
       }
     ]
+  },
+  {
+    "id": "villepin-institutions-02",
+    "candidat": "villepin-dominique",
+    "theme": "institutions",
+    "titre": "Défendre l'audiovisuel public, dont le coût est « le coût de la démocratie »",
+    "resume": "Se déclare « ardent défenseur du service public » de l'audiovisuel, qui « n'a pas vocation à faire la course à l'audimat avec les chaînes privées », et déclare : « Il y a un coût indispensable à l'audiovisuel public qui correspond à sa mission d'information ». Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer, rapportés par Public Sénat.",
+    "citation": "ce coût c'est le coût de la démocratie",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer", "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

@@ -206,5 +206,18 @@
       { "titre": "L'Avenir en commun, édition 2027 — partie 3, « À chacun selon ses besoins »", "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1", "editeur": "melenchon2027.fr", "type": "officiel", "consulte_le": "2026-11-16" },
       { "titre": "L'Avenir en commun, édition 2027 — partie 4, « Faire de la santé un enjeu global »", "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4", "editeur": "melenchon2027.fr", "type": "officiel", "consulte_le": "2026-11-16" }
     ]
+  },
+  {
+    "id": "melenchon-institutions-03",
+    "candidat": "melenchon-jean-luc",
+    "theme": "institutions",
+    "titre": "Garantir le financement de l'audiovisuel public par une contribution dédiée et élire ses présidents au Parlement",
+    "resume": "Propose de « garantir l'indépendance, le pluralisme et le financement de l'audiovisuel public » par une contribution audiovisuelle dédiée, universelle et progressive ; d'« élire au Parlement les présidents de France Télévisions et de Radio France » ; et une loi anti-concentration dans les médias. Section « La Révolution citoyenne dans les médias ».",
+    "citation": "Garantir l'indépendance, le pluralisme et le financement de l'audiovisuel public",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "L'Avenir en commun, édition 2027 — partie 5, « Le pouvoir au peuple »", "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1", "editeur": "melenchon2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

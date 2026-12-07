@@ -1162,6 +1162,25 @@
     ]
   },
   {
+    "id": "philippe-institutions-01",
+    "candidat": "philippe-edouard",
+    "theme": "institutions",
+    "titre": "Maintenir un service public de l'information « exigeant avec lui-même »",
+    "resume": "Déclare qu'il est « légitime » qu'un pays comme la France dispose d'un service public de l'information, à condition qu'il soit « exigeant avec lui-même », et juge sa disparition dangereuse pour le débat public. Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer, rapportés par Public Sénat.",
+    "citation": "exigeant avec lui-même",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
+        "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "editeur": "Public Sénat",
+        "type": "media",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "melenchon-retraites-01",
     "candidat": "melenchon-jean-luc",
     "theme": "retraites",
@@ -1544,6 +1563,25 @@
     ]
   },
   {
+    "id": "melenchon-institutions-03",
+    "candidat": "melenchon-jean-luc",
+    "theme": "institutions",
+    "titre": "Garantir le financement de l'audiovisuel public par une contribution dédiée et élire ses présidents au Parlement",
+    "resume": "Propose de « garantir l'indépendance, le pluralisme et le financement de l'audiovisuel public » par une contribution audiovisuelle dédiée, universelle et progressive ; d'« élire au Parlement les présidents de France Télévisions et de Radio France » ; et une loi anti-concentration dans les médias. Section « La Révolution citoyenne dans les médias ».",
+    "citation": "Garantir l'indépendance, le pluralisme et le financement de l'audiovisuel public",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      {
+        "titre": "L'Avenir en commun, édition 2027 — partie 5, « Le pouvoir au peuple »",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "editeur": "melenchon2027.fr",
+        "type": "officiel",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "retailleau-positionnement-01",
     "candidat": "retailleau-bruno",
     "theme": "securite-justice",
@@ -1854,6 +1892,25 @@
         "editeur": "LCP - Assemblée nationale",
         "type": "media",
         "consulte_le": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-institutions-01",
+    "candidat": "le-pen-marine",
+    "theme": "institutions",
+    "titre": "Un audiovisuel public moins « pléthorique »",
+    "resume": "Déclare « qu'une grande démocratie n'a pas besoin d'avoir un service […] public qui soit aussi pléthorique que celui que nous avons », et se dit « plus exigeante à l'égard des médias de service public » qu'à l'égard des médias privés. Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer, rapportés par Public Sénat ; aucune mesure chiffrée ni de privatisation n'est rapportée.",
+    "citation": "qu'une grande démocratie n'a pas besoin d'avoir un service […] public qui soit aussi pléthorique que celui que nous avons",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
+        "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "editeur": "Public Sénat",
+        "type": "media",
+        "consulte_le": "2026-12-07"
       }
     ]
   },
@@ -2764,6 +2821,25 @@
     ]
   },
   {
+    "id": "villepin-institutions-02",
+    "candidat": "villepin-dominique",
+    "theme": "institutions",
+    "titre": "Défendre l'audiovisuel public, dont le coût est « le coût de la démocratie »",
+    "resume": "Se déclare « ardent défenseur du service public » de l'audiovisuel, qui « n'a pas vocation à faire la course à l'audimat avec les chaînes privées », et déclare : « Il y a un coût indispensable à l'audiovisuel public qui correspond à sa mission d'information ». Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer, rapportés par Public Sénat.",
+    "citation": "ce coût c'est le coût de la démocratie",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
+        "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "editeur": "Public Sénat",
+        "type": "media",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "verdier-institutions-01",
     "candidat": "verdier-fabien",
     "theme": "institutions",
@@ -3112,6 +3188,25 @@
     ]
   },
   {
+    "id": "roussel-institutions-01",
+    "candidat": "roussel-fabien",
+    "theme": "institutions",
+    "titre": "Un financement plus important et garanti pour France Télévisions et Radio France",
+    "resume": "Après la suppression de la contribution à l'audiovisuel public en 2022, réclame pour France Télévisions et Radio France « un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année », des programmes « avec moins de publicité », et la liberté des journalistes « face au pouvoir politique comme aux intérêts privés ».",
+    "citation": "un financement plus important et garanti dans la durée",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      {
+        "titre": "Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "editeur": "fabienroussel2027.fr",
+        "type": "officiel",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "kazib-travail-salaires-01",
     "candidat": "kazib-anasse",
     "theme": "travail-salaires",
@@ -3384,6 +3479,63 @@
         "editeur": "Public Sénat",
         "type": "media",
         "consulte_le": "2026-11-02"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-immigration-03",
+    "candidat": "zemmour-eric",
+    "theme": "immigration",
+    "titre": "Un référendum sur la politique migratoire",
+    "resume": "Promet un référendum sur « la politique migratoire globalement », au motif que ce n'est pas à un juge de gouverner à la place du peuple. Annonce faite au journal de 20 heures de TF1 le 10 novembre 2026, rapportée par l'AFP ; les questions posées ne sont pas précisées.",
+    "citation": "la politique migratoire globalement",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "Éric Zemmour annonce sa candidature à la présidentielle pour « conserver une France française »",
+        "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+        "editeur": "Sud Radio (AFP)",
+        "type": "media",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-immigration-04",
+    "candidat": "zemmour-eric",
+    "theme": "immigration",
+    "titre": "« Deux millions d'immigrés en moins » à la fin du quinquennat",
+    "resume": "Fixe l'objectif d'une « immigration négative » et de « deux millions d'immigrés en moins à la fin du quinquennat ». Annonce faite au journal de 20 heures de TF1 le 10 novembre 2026, rapportée par l'AFP.",
+    "citation": "deux millions d'immigrés en moins à la fin du quinquennat",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "Éric Zemmour annonce sa candidature à la présidentielle pour « conserver une France française »",
+        "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+        "editeur": "Sud Radio (AFP)",
+        "type": "media",
+        "consulte_le": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-institutions-01",
+    "candidat": "zemmour-eric",
+    "theme": "institutions",
+    "titre": "Privatiser entièrement l'audiovisuel public et supprimer l'Arcom",
+    "resume": "Propose la « privatisation totale du service public » de l'audiovisuel et la suppression de l'Arcom et des règles de temps de parole. Déclare que « la télévision publique est devenue plus que jamais une machine de propagande de la gauche ». Propos tenus le 7 décembre 2026 au grand oral des candidats sur la liberté d'informer (Association de la presse présidentielle, LCP-Public Sénat).",
+    "citation": "privatisation totale du service public",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      {
+        "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
+        "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+        "editeur": "Public Sénat",
+        "type": "media",
+        "consulte_le": "2026-12-07"
       }
     ]
   },

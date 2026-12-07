@@ -34,5 +34,31 @@
         "consulte_le": "2026-11-02"
       }
     ]
+  },
+  {
+    "id": "zemmour-immigration-03",
+    "candidat": "zemmour-eric",
+    "theme": "immigration",
+    "titre": "Un référendum sur la politique migratoire",
+    "resume": "Promet un référendum sur « la politique migratoire globalement », au motif que ce n'est pas à un juge de gouverner à la place du peuple. Annonce faite au journal de 20 heures de TF1 le 10 novembre 2026, rapportée par l'AFP ; les questions posées ne sont pas précisées.",
+    "citation": "la politique migratoire globalement",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Éric Zemmour annonce sa candidature à la présidentielle pour « conserver une France française »", "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise", "editeur": "Sud Radio (AFP)", "type": "media", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "zemmour-immigration-04",
+    "candidat": "zemmour-eric",
+    "theme": "immigration",
+    "titre": "« Deux millions d'immigrés en moins » à la fin du quinquennat",
+    "resume": "Fixe l'objectif d'une « immigration négative » et de « deux millions d'immigrés en moins à la fin du quinquennat ». Annonce faite au journal de 20 heures de TF1 le 10 novembre 2026, rapportée par l'AFP.",
+    "citation": "deux millions d'immigrés en moins à la fin du quinquennat",
+    "chiffrage": null,
+    "statut_verification": "source-media",
+    "sources": [
+      { "titre": "Éric Zemmour annonce sa candidature à la présidentielle pour « conserver une France française »", "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise", "editeur": "Sud Radio (AFP)", "type": "media", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

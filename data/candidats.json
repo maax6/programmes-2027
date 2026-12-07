@@ -459,10 +459,11 @@
     "couleur": "#3a3a6e",
     "site_officiel": "https://www.parti-reconquete.fr/",
     "programme_url": null,
-    "note": "A officialisé sa candidature le 17 septembre 2026 sur BFMTV : « Vous avez compris, je serai candidat à la présidentielle ». Il avait auparavant déclaré : « S'il n'y a pas de primaire, je serai candidat. S'il y en a, je serai candidat à la primaire. »",
+    "note": "A officialisé sa candidature le 17 septembre 2026 sur BFMTV : « Vous avez compris, je serai candidat à la présidentielle ». Il avait auparavant déclaré : « S'il n'y a pas de primaire, je serai candidat. S'il y en a, je serai candidat à la primaire. » Selon l'AFP, son entourage a précisé que les propos de septembre n'étaient pas une déclaration formelle ; il a annoncé officiellement sa candidature au journal de 20 heures de TF1 le 10 novembre 2026. date_declaration garde la date du 17 septembre, retenue par LCP et Public Sénat.",
     "sources": [
       { "titre": "Éric Zemmour affirme sur RTL qu'il se prépare à la présidentielle 2027", "url": "https://www.rtl.fr/actu/politique/s-il-n-y-a-pas-de-primaire-je-serai-candidat-eric-zemmour-affirme-sur-rtl-qu-il-se-prepare-a-la-presidentielle-2027-malgre-la-percee-magnifique-de-sarah-knafo-7900630227", "editeur": "RTL", "type": "media", "consulte_le": "2026-07-31" },
-      { "titre": "Présidentielle 2027 : Éric Zemmour officialise sa candidature", "url": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-10-26" }
+      { "titre": "Présidentielle 2027 : Éric Zemmour officialise sa candidature", "url": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-10-26" },
+      { "titre": "Éric Zemmour annonce sa candidature à la présidentielle pour « conserver une France française »", "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise", "editeur": "Sud Radio (AFP)", "type": "media", "consulte_le": "2026-12-07" }
     ]
   },
   {

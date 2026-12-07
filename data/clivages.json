@@ -261,5 +261,18 @@
       "le-pen-marine": { "option": "reformer", "proposition": "le-pen-education-01" },
       "attal-gabriel": { "option": "reformer", "proposition": "attal-education-07" }
     }
+  },
+  {
+    "id": "audiovisuel-public",
+    "theme": "institutions",
+    "question": "Quel avenir pour l'audiovisuel public ?",
+    "options": [
+      { "id": "privatiser", "label": "Le privatiser" },
+      { "id": "reduire", "label": "En réduire le périmètre" },
+      { "id": "maintenir", "label": "Le maintenir" },
+      { "id": "financement-garanti", "label": "Le maintenir avec un financement dédié et garanti" }
+    ],
+    "positions": {
+    }
   }
 ]

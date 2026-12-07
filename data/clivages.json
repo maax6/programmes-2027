@@ -138,7 +138,8 @@
     "positions": {
       "attal-gabriel": { "option": "augmenter", "proposition": "attal-defense-01" },
       "philippe-edouard": { "option": "augmenter", "proposition": "philippe-defense-01" },
-      "kazib-anasse": { "option": "reduire", "proposition": "kazib-defense-01" }
+      "kazib-anasse": { "option": "reduire", "proposition": "kazib-defense-01" },
+      "roussel-fabien": { "option": "stabiliser", "proposition": "roussel-defense-01" }
     }
   },
   {

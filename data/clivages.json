@@ -274,7 +274,8 @@
     ],
     "positions": {
       "zemmour-eric": { "option": "privatiser", "proposition": "zemmour-institutions-01" },
-      "le-pen-marine": { "option": "reduire", "proposition": "le-pen-institutions-01" }
+      "le-pen-marine": { "option": "reduire", "proposition": "le-pen-institutions-01" },
+      "philippe-edouard": { "option": "maintenir", "proposition": "philippe-institutions-01" }
     }
   }
 ]

@@ -24,5 +24,135 @@
     "sources": [
       { "titre": "Parcoursup: suppression, remplacement, réforme... Ce que proposent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-10-26" }
     ]
+  },
+  {
+    "id": "roussel-salaires-01",
+    "candidat": "roussel-fabien",
+    "theme": "travail-salaires",
+    "titre": "Porter le SMIC à 2 200 euros brut par mois",
+    "resume": "Propose de porter le SMIC à 2 200 euros brut par mois, « contre 1 867€ depuis le 1er juin 2026 », soit une hausse d'environ 333 euros par mois, pour « permettre de vivre dignement de son travail et de relancer l'économie ». La page ne précise ni le calendrier, ni le financement.",
+    "citation": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois.",
+    "chiffrage": "Hausse d'environ 333 € brut par mois (montant annoncé par Fabien Roussel)",
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "SMIC à 2 200 € brut par mois", "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-retraites-01",
+    "candidat": "roussel-fabien",
+    "theme": "retraites",
+    "titre": "Abroger la réforme de 2023 et revenir à la retraite à 60 ans à taux plein",
+    "resume": "Demande « l'abrogation totale de la réforme de 2023 » et « le retour de la retraite à 60 ans à taux plein ». Financement annoncé : davantage d'emplois, de meilleurs salaires et la fin des exonérations de cotisations. La page ne précise pas la durée de cotisation.",
+    "citation": "le retour de la retraite à 60 ans à taux plein",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Retraite à 60 ans", "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-salaires-02",
+    "candidat": "roussel-fabien",
+    "theme": "travail-salaires",
+    "titre": "Rétablir l'échelle mobile des salaires et indexer les pensions sur les prix",
+    "resume": "Propose « de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 » : les salaires augmenteraient automatiquement au rythme des prix. Refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix.",
+    "citation": "de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-defense-01",
+    "candidat": "roussel-fabien",
+    "theme": "defense",
+    "titre": "Geler les budgets militaires",
+    "resume": "Propose « de geler les budgets militaires », alors que la loi de programmation militaire prévoit une forte hausse des dépenses de défense et que l'OTAN a fixé à ses membres un objectif de 5 % du PIB. Qualifie le dernier budget de « budget militaire, de la guerre ».",
+    "citation": "Fabien Roussel propose de geler les budgets militaires.",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-defense-02",
+    "candidat": "roussel-fabien",
+    "theme": "defense",
+    "titre": "Sortir de l'OTAN",
+    "resume": "Propose « que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009 », et plaide pour « une sécurité européenne indépendante, fondée sur la coopération et la sécurité collective ».",
+    "citation": "Il propose donc que la France sorte de l'OTAN",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-sante-01",
+    "candidat": "roussel-fabien",
+    "theme": "sante",
+    "titre": "Un plan pour l'hôpital public avec 100 000 emplois",
+    "resume": "Propose « un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois ».",
+    "citation": "un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-sante-02",
+    "candidat": "roussel-fabien",
+    "theme": "sante",
+    "titre": "Remboursement à 100 % des soins prescrits par la Sécurité sociale",
+    "resume": "Propose de « réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits », et défend une Sécurité sociale universelle « financée par les cotisations et gérée par les assurés sociaux ».",
+    "citation": "réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-securite-01",
+    "candidat": "roussel-fabien",
+    "theme": "securite-justice",
+    "titre": "Rétablir la police de proximité",
+    "resume": "Propose de rétablir la police de proximité, supprimée en 2003, « avec des recrutements de policiers, gendarmes et douaniers de proximité, une direction dédiée et des effectifs équilibrés entre jeunes recrues et agents expérimentés ».",
+    "citation": "avec des recrutements de policiers, gendarmes et douaniers de proximité",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-logement-01",
+    "candidat": "roussel-fabien",
+    "theme": "logement",
+    "titre": "Remettre un million de logements vacants sur le marché et produire deux millions de logements en cinq ans",
+    "resume": "Propose de remettre sur le marché un million de logements inoccupés, notamment par la réquisition des logements vides et l'encadrement des locations touristiques ; et de produire deux millions de logements en cinq ans, dont 200 000 logements sociaux par an, grâce au retour de 15 milliards d'euros par an d'aides de l'État à la construction et à une « loi SRU 2 ».",
+    "citation": "deux millions de logements seraient produits en cinq ans, dont 200 000 logements sociaux par an",
+    "chiffrage": "15 Md€ par an d'aides de l'État à la construction (montant annoncé par Fabien Roussel)",
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "roussel-economie-01",
+    "candidat": "roussel-fabien",
+    "theme": "economie",
+    "titre": "Nationaliser TotalEnergies",
+    "resume": "Défend la nationalisation de TotalEnergies qui, « aux côtés d'EDF et d'Engie, elle aussi nationalisée », formerait « un grand pôle public de l'énergie », présenté comme le moyen de contrôler les prix des carburants et du gaz et d'organiser la transition énergétique.",
+    "citation": "Fabien Roussel défend la nationalisation de TotalEnergies",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nos propositions", "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", "editeur": "fabienroussel2027.fr", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

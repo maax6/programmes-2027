@@ -276,7 +276,8 @@
       "zemmour-eric": { "option": "privatiser", "proposition": "zemmour-institutions-01" },
       "le-pen-marine": { "option": "reduire", "proposition": "le-pen-institutions-01" },
       "philippe-edouard": { "option": "maintenir", "proposition": "philippe-institutions-01" },
-      "villepin-dominique": { "option": "maintenir", "proposition": "villepin-institutions-02" }
+      "villepin-dominique": { "option": "maintenir", "proposition": "villepin-institutions-02" },
+      "roussel-fabien": { "option": "financement-garanti", "proposition": "roussel-institutions-01" }
     }
   }
 ]

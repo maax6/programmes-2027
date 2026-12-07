@@ -140,14 +140,16 @@
     "nom": "Karim Bouamrane",
     "parti": "Parti socialiste",
     "famille": "gauche",
-    "statut": "declare",
+    "statut": "retire",
+    "date_retrait": "2026-12-03",
     "etat_programme": "aucun-publie-2027",
     "couleur": "#f0708a",
     "site_officiel": null,
     "programme_url": null,
-    "note": "Maire de Saint-Ouen, candidat « pour une France humaine et une France forte ».",
+    "note": "Maire de Saint-Ouen, candidat « pour une France humaine et une France forte ». A annoncé le retrait de sa candidature sur BFMTV le 3 décembre 2026 et son soutien à Raphaël Glucksmann, qu'il qualifie de « meilleur candidat pour incarner la social-démocratie » (LCP).",
     "sources": [
-      { "titre": "Présidentielle 2027 : la liste des candidats déjà en lice et des prétendants", "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373", "editeur": "LCP", "type": "media", "consulte_le": "2026-07-31" }
+      { "titre": "Présidentielle 2027 : la liste des candidats déjà en lice et des prétendants", "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373", "editeur": "LCP", "type": "media", "consulte_le": "2026-07-31" },
+      { "titre": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann", "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-12-07" }
     ]
   },
   {

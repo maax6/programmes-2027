@@ -277,7 +277,8 @@
       "le-pen-marine": { "option": "reduire", "proposition": "le-pen-institutions-01" },
       "philippe-edouard": { "option": "maintenir", "proposition": "philippe-institutions-01" },
       "villepin-dominique": { "option": "maintenir", "proposition": "villepin-institutions-02" },
-      "roussel-fabien": { "option": "financement-garanti", "proposition": "roussel-institutions-01" }
+      "roussel-fabien": { "option": "financement-garanti", "proposition": "roussel-institutions-01" },
+      "melenchon-jean-luc": { "option": "financement-garanti", "proposition": "melenchon-institutions-03" }
     }
   }
 ]

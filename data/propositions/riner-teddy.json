@@ -39,5 +39,70 @@
     "sources": [
       { "titre": "Retraites, salaires, sécurité: que propose Teddy Riner pour la présidentielle?", "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-11-16" }
     ]
+  },
+  {
+    "id": "riner-economie-01",
+    "candidat": "riner-teddy",
+    "theme": "economie",
+    "titre": "Stabiliser puis réduire la dette en dépensant moins",
+    "resume": "Propose de « stabiliser puis réduire la dette en dépensant moins et en investissant mieux », et de « simplifier et rendre efficace l'action administrative ». Priorité « Dette et fonctionnement de l'État » de la page d'accueil de son site de campagne ; aucun montant ni calendrier n'est donné. La priorité ne mentionne ni impôts ni prélèvements.",
+    "citation": "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Accueil | La France Qu'on Veut", "url": "https://www.riner2027.fr/", "editeur": "riner2027.fr (La France Qu'on Veut)", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "riner-travail-02",
+    "candidat": "riner-teddy",
+    "theme": "travail-salaires",
+    "titre": "Récompenser l'effort et baisser les charges sur les salaires",
+    "resume": "Priorité « Dignité & Travail » de son site de campagne : « récompenser l'effort, baisser les charges sur les salaires et protéger le pouvoir de vivre de tous les Français ». Les charges concernées et les montants ne sont pas précisés.",
+    "citation": "Récompenser l'effort, baisser les charges sur les salaires et protéger le pouvoir de vivre de tous les Français",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Accueil | La France Qu'on Veut", "url": "https://www.riner2027.fr/", "editeur": "riner2027.fr (La France Qu'on Veut)", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "riner-sante-01",
+    "candidat": "riner-teddy",
+    "theme": "sante",
+    "titre": "Lutter contre les déserts médicaux et réinvestir dans les hôpitaux",
+    "resume": "Priorité « Santé & Territoires » de son site de campagne : « en finir avec les déserts médicaux, simplifier l'accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants ». Aucune mesure chiffrée.",
+    "citation": "En finir avec les déserts médicaux, simplifier l'accès aux soins",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Accueil | La France Qu'on Veut", "url": "https://www.riner2027.fr/", "editeur": "riner2027.fr (La France Qu'on Veut)", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "riner-education-01",
+    "candidat": "riner-teddy",
+    "theme": "education",
+    "titre": "Réinvestir dans l'enseignement et valoriser les professeurs",
+    "resume": "Priorité « Éducation & Avenir » de son site de campagne : « réinvestir dans l'Enseignement et ses infrastructures, valoriser les professeurs et préparer nos jeunes aux défis et aux métiers de demain ». Aucune mesure chiffrée.",
+    "citation": "Réinvestir dans l'Enseignement et ses infrastructures, valoriser les professeurs",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Accueil | La France Qu'on Veut", "url": "https://www.riner2027.fr/", "editeur": "riner2027.fr (La France Qu'on Veut)", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
+  },
+  {
+    "id": "riner-economie-02",
+    "candidat": "riner-teddy",
+    "theme": "economie",
+    "titre": "Une France qui s'endette principalement auprès des Français",
+    "resume": "Priorité « Souveraineté » de son site de campagne : « bâtir une France souveraine, qui s'endette principalement auprès des Français, pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture ». Le mécanisme n'est pas précisé ; aucun niveau d'effort de défense n'est indiqué.",
+    "citation": "Bâtir une France souveraine, qui s'endette principalement auprès des Français",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Accueil | La France Qu'on Veut", "url": "https://www.riner2027.fr/", "editeur": "riner2027.fr (La France Qu'on Veut)", "type": "officiel", "consulte_le": "2026-12-07" }
+    ]
   }
 ]

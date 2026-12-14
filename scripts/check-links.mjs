@@ -5,8 +5,13 @@
  * Vérifie que chaque URL citée en source dans data/*.json répond encore.
  * Aucune dépendance. Usage : node scripts/check-links.mjs [--json]
  *
- * Sortie : code 1 si au moins une URL est morte (4xx/5xx ou injoignable).
- * Les redirections sont signalées mais ne font pas échouer le contrôle.
+ * Sortie : code 1 si au moins une URL est morte (404, 410, autre 4xx, 5xx,
+ * domaine introuvable, délai dépassé).
+ * Ne font pas échouer le contrôle, mais sont listés :
+ *  - les redirections ;
+ *  - les refus (401, 403, 429, connexion coupée) : beaucoup de sites de presse
+ *    bloquent les adresses des runners GitHub alors que la page existe. Ils
+ *    sont à vérifier à la main dans un navigateur.
  *
  * Ce script existe parce que la passe de veille automatisée ne peut pas
  * contrôler ses propres sources : son outil de récupération de pages
@@ -68,7 +73,9 @@ async function tester(url) {
     if (r.status === 405 || r.status === 403 || r.status === 501) r = await essai('GET');
     return r;
   } catch (e) {
-    return { status: 0, erreur: e.name === 'AbortError' ? 'délai dépassé' : e.message };
+    if (e.name === 'AbortError') return { status: 0, erreur: 'délai dépassé' };
+    const code = e.cause?.code || '';
+    return { status: 0, code, erreur: code ? `${e.message} (${code})` : e.message };
   }
 }
 
@@ -85,22 +92,35 @@ await Promise.all(
 );
 resultats.sort((a, b) => a.url.localeCompare(b.url));
 
-const morts = resultats.filter((r) => r.status === 0 || r.status >= 400);
+/* Refus : le serveur répond mais ne veut pas de la CI (anti-robots). La page
+   existe sans doute ; la CI ne peut pas trancher, un humain si. */
+const CODES_REFUS = new Set([401, 403, 429]);
+const ERREURS_REFUS = new Set(['ECONNRESET', 'UND_ERR_SOCKET', 'EPIPE']);
+const estRefus = (r) => CODES_REFUS.has(r.status) || (r.status === 0 && ERREURS_REFUS.has(r.code));
+
+const refusees = resultats.filter(estRefus);
+const morts = resultats.filter((r) => (r.status === 0 || r.status >= 400) && !estRefus(r));
 const redirigees = resultats.filter((r) => r.status >= 200 && r.status < 400 && r.finale && r.finale !== r.url);
 
 if (JSON_OUT) {
-  console.log(JSON.stringify({ total: resultats.length, morts, redirigees }, null, 2));
+  console.log(JSON.stringify({ total: resultats.length, morts, refusees, redirigees }, null, 2));
 } else {
   console.log(`\nProgrammes 2027 — contrôle des liens\n`);
   console.log(`  ${String(resultats.length).padStart(4)}  URL distinctes contrôlées`);
-  console.log(`  ${String(resultats.length - morts.length).padStart(4)}  répondent`);
+  console.log(`  ${String(resultats.length - morts.length - refusees.length).padStart(4)}  répondent`);
+  console.log(`  ${String(refusees.length).padStart(4)}  refusent la CI (à vérifier à la main)`);
   console.log(`  ${String(morts.length).padStart(4)}  ne répondent pas`);
+  if (refusees.length) {
+    console.log(`\n⚠ ${refusees.length} refus, sans doute anti-robots : ouvrir chaque lien dans un navigateur.`);
+    console.log(`  S'il s'affiche, rien à faire ; sinon, traiter comme un lien mort (charte, règle 1).`);
+    for (const r of refusees) console.log(`  · ${r.url}\n      ${r.erreur ? 'connexion coupée : ' + r.erreur : 'code HTTP ' + r.status}\n      ${r.contextes.join(', ')}`);
+  }
   if (redirigees.length) {
     console.log(`\n→ ${redirigees.length} redirection(s), à vérifier sans urgence :`);
     for (const r of redirigees) console.log(`  · ${r.url}\n      → ${r.finale}\n      ${r.contextes.join(', ')}`);
   }
   // Un échec total signale presque toujours un réseau sortant bloqué, pas des liens morts.
-  if (morts.length === resultats.length && resultats.length > 3) {
+  if (morts.length + refusees.length === resultats.length && resultats.length > 3) {
     console.error(`\n✖ Aucune des ${resultats.length} URL n'a répondu.`);
     console.error(`  C'est le symptôme d'un réseau sortant bloqué, pas de liens morts.`);
     console.error(`  Ce contrôle n'est probant que là où l'accès à Internet est complet :`);

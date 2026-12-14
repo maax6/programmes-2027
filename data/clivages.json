@@ -261,7 +261,8 @@
       "glucksmann-raphael": { "option": "remplacer", "proposition": "glucksmann-education-01" },
       "retailleau-bruno": { "option": "remplacer", "proposition": "retailleau-education-01" },
       "le-pen-marine": { "option": "reformer", "proposition": "le-pen-education-01" },
-      "attal-gabriel": { "option": "reformer", "proposition": "attal-education-07" }
+      "attal-gabriel": { "option": "reformer", "proposition": "attal-education-07" },
+      "branco-juan": { "option": "supprimer", "proposition": "branco-education-01" }
     }
   },
   {

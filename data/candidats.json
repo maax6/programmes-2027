@@ -5,13 +5,14 @@
     "parti": "Lutte ouvrière",
     "famille": "extreme-gauche",
     "statut": "declare",
-    "etat_programme": "aucun-publie-2027",
+    "etat_programme": "orientations",
     "couleur": "#8b1a1a",
     "site_officiel": "https://www.lutte-ouvriere.org/",
-    "programme_url": null,
-    "note": "Candidature portée par Lutte ouvrière, comme en 2012, 2017 et 2022.",
+    "programme_url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+    "note": "Candidature portée par Lutte ouvrière, comme en 2012, 2017 et 2022. La brochure « Nathalie Arthaud — Présidentielle 2027 » (fête de Lutte ouvrière, mai 2026, supplément du 26 juin 2026) s'ouvre sur un message signé de la candidate (« C'est ce programme communiste, révolutionnaire et internationaliste que je veux porter ») ; elle se présente comme un programme « à imposer par les luttes, pas un programme électoral ». Aucun site de campagne au nom de la candidate n'a été trouvé : `site_officiel` reste celui du parti.",
     "sources": [
-      { "titre": "Présidentielle 2027 : la liste des candidats déjà en lice et des prétendants", "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373", "editeur": "LCP", "type": "media", "consulte_le": "2026-07-31" }
+      { "titre": "Présidentielle 2027 : la liste des candidats déjà en lice et des prétendants", "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-deja-en-lice-et-des-pretendants-436373", "editeur": "LCP", "type": "media", "consulte_le": "2026-07-31" },
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
     ]
   },
   {

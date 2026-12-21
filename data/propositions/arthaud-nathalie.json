@@ -1,0 +1,93 @@
+[
+  {
+    "id": "arthaud-salaires-01",
+    "candidat": "arthaud-nathalie",
+    "theme": "travail-salaires",
+    "titre": "Au moins 2 200 euros net par mois et 300 à 500 euros d'augmentation",
+    "resume": "Déclare qu'« il faut gagner au moins 2 200 euros net par mois pour s'en sortir » et revendique « 300, 400, 500 euros d'augmentation », ainsi qu'« une augmentation massive des salaires, des allocations et des pensions » (p. 9). Le document ne mentionne pas le SMIC et présente ces revendications comme un programme « à imposer par les luttes, pas un programme électoral » (p. 24).",
+    "citation": "Aujourd'hui il faut gagner au moins 2 200 euros net par mois pour s'en sortir.",
+    "chiffrage": "2 200 € net par mois ; 300 à 500 € d'augmentation (revendications annoncées par la candidate)",
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "arthaud-salaires-02",
+    "candidat": "arthaud-nathalie",
+    "theme": "travail-salaires",
+    "titre": "Indexer les salaires sur les prix",
+    "resume": "Revendique l'indexation des salaires sur la hausse des prix (p. 9).",
+    "citation": "quand les prix montent, notre salaire doit suivre !",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "arthaud-travail-01",
+    "candidat": "arthaud-nathalie",
+    "theme": "travail-salaires",
+    "titre": "Baisser le temps de travail sans perte de salaire et répartir le travail entre tous",
+    "resume": "Propose de « baisser le temps et la charge de travail sans perte de salaire » et d'« imposer que le travail soit réparti entre tous » (p. 10). Aucune durée hebdomadaire n'est chiffrée.",
+    "citation": "Il faut baisser le temps et la charge de travail sans perte de salaire pour permettre à tous de vivre.",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "arthaud-economie-01",
+    "candidat": "arthaud-nathalie",
+    "theme": "economie",
+    "titre": "Rendre publics les comptes des grandes entreprises",
+    "resume": "Propose d'« imposer que l'intégralité des comptes des grandes entreprises soit rendue publique » (p. 11), par la « levée du secret commercial et du secret des affaires » (p. 12).",
+    "citation": "imposer que l'intégralité des comptes des grandes entreprises soit rendue publique.",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "arthaud-economie-02",
+    "candidat": "arthaud-nathalie",
+    "theme": "economie",
+    "titre": "Exproprier sans indemnité les grands groupes du pétrole et de l'armement",
+    "resume": "Revendique l'« expropriation sans indemnité ni rachat » des actionnaires des grands groupes, notamment du pétrole et de l'armement, et la « confiscation des bénéfices » de ceux qu'elle désigne comme « profiteurs de guerre » (p. 12).",
+    "citation": "Expropriation sans indemnité ni rachat de leurs actionnaires",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "arthaud-immigration-01",
+    "candidat": "arthaud-nathalie",
+    "theme": "immigration",
+    "titre": "Régulariser tous les sans-papiers, liberté de circulation et d'installation",
+    "resume": "Revendique la « régularisation de tous les sans-papiers » et la « liberté de circulation et d'installation pour chaque être humain » (p. 14).",
+    "citation": "Régularisation de tous les sans-papiers, liberté de circulation et d'installation pour chaque être humain",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "arthaud-defense-01",
+    "candidat": "arthaud-nathalie",
+    "theme": "defense",
+    "titre": "Les milliards pour les hôpitaux et les écoles, pas pour la guerre",
+    "resume": "Oppose les dépenses de guerre aux dépenses d'hôpitaux et d'écoles (p. 12). Le document ne fixe aucun niveau de budget militaire.",
+    "citation": "les milliards pour les hôpitaux, les écoles, pas pour la guerre !",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Nathalie Arthaud — Présidentielle 2027 (brochure, fête annuelle de Lutte ouvrière, mai 2026 ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "editeur": "Lutte ouvrière (lutte-ouvriere.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  }
+]

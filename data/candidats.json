@@ -252,15 +252,18 @@
     "nom": "Bernard Cazeneuve",
     "parti": "La Convention",
     "famille": "gauche",
-    "statut": "declare",
+    "statut": "retire",
     "date_declaration": "2026-07-16",
+    "date_retrait": "2026-12-18",
     "etat_programme": "aucun-publie-2027",
     "couleur": "#9e6f9e",
     "site_officiel": null,
     "programme_url": null,
-    "note": "Ancien Premier ministre. S'est déclaré candidat dans un entretien au Parisien le 16 juillet 2026 et a décliné la primaire socialiste.",
+    "note": "Ancien Premier ministre. S'est déclaré candidat dans un entretien au Parisien le 16 juillet 2026 et a décliné la primaire socialiste. Le 18 décembre 2026, il officialise son soutien à la candidature de Raphaël Glucksmann lors d'une conférence de presse commune à Paris (LCP, Public Sénat). LCP le présente comme celui qui « avait un temps envisagé de se présenter ». Il récuse le terme de « ralliement » ; aucune déclaration de retrait formulée en ces termes n'a été lue. Le statut « retire » repose sur ce soutien public à un autre candidat.",
     "sources": [
-      { "titre": "Présidentielle 2027 : qui sont les candidats officiellement déclarés", "url": "https://www.france24.com/fr/france/20260524-france-presidentielle-2027-qui-sont-les-candidats-officiellement-declares", "editeur": "France 24", "type": "media", "consulte_le": "2026-07-31" }
+      { "titre": "Présidentielle 2027 : qui sont les candidats officiellement déclarés", "url": "https://www.france24.com/fr/france/20260524-france-presidentielle-2027-qui-sont-les-candidats-officiellement-declares", "editeur": "France 24", "type": "media", "consulte_le": "2026-07-31" },
+      { "titre": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann", "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-12-21" },
+      { "titre": "Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-12-21" }
     ]
   },
   {

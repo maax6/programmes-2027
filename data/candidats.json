@@ -447,11 +447,12 @@
     "couleur": "#1b3f6e",
     "site_officiel": "https://marinelepen.com/",
     "programme_url": null,
-    "note": "Candidature confirmée le 7 juillet 2026, le soir de sa condamnation en appel dans l'affaire des assistants parlementaires du FN : la peine d'inéligibilité, ramenée à 15 mois fermes déjà exécutés, ne fait pas obstacle à sa candidature. Elle s'est pourvue en cassation. Site de campagne mis en ligne le 7 juillet 2026, distinct du site du Rassemblement national. Il annonce « Découvrez son programme » mais ne publie aucune page de programme : `programme_url` reste vide.",
+    "note": "Candidature confirmée le 7 juillet 2026, le soir de sa condamnation en appel dans l'affaire des assistants parlementaires du FN : la peine d'inéligibilité, ramenée à 15 mois fermes déjà exécutés, ne fait pas obstacle à sa candidature. Elle s'est pourvue en cassation. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel ses questions prioritaires de constitutionnalité ; l'audience sur le pourvoi est fixée au 4 mars 2027, avec une décision attendue environ un mois plus tard (LCP). Site de campagne mis en ligne le 7 juillet 2026, distinct du site du Rassemblement national. Il annonce « Découvrez son programme » mais ne publie aucune page de programme : `programme_url` reste vide.",
     "sources": [
       { "titre": "Procès des assistants du RN : Marine Le Pen condamnée en appel, mais éligible à l'élection présidentielle 2027", "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/proces-des-assistants-du-rn-marine-le-pen-condamnee-en-appel-mais-eligible-a-l-election-presidentielle-2027/", "editeur": "Touteleurope.eu", "type": "media", "consulte_le": "2026-07-31" },
       { "titre": "Inéligibilité, peine de prison… Pourquoi la condamnation de Marine Le Pen a été réduite en appel", "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/ineligibilite-peine-de-prison-pourquoi-la-condamnation-de-marine-le-pen-a-ete-reduite-en-appel_8098121.html", "editeur": "franceinfo", "type": "media", "consulte_le": "2026-07-31" },
-      { "titre": "Présidentielles 2027 : Marine Le Pen, Site Officiel de Campagne", "url": "https://marinelepen.com/", "editeur": "marinelepen.com", "type": "officiel", "consulte_le": "2026-08-10" }
+      { "titre": "Présidentielles 2027 : Marine Le Pen, Site Officiel de Campagne", "url": "https://marinelepen.com/", "editeur": "marinelepen.com", "type": "officiel", "consulte_le": "2026-08-10" },
+      { "titre": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection", "url": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-12-21" }
     ]
   },
   {

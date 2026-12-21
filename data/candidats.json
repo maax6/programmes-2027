@@ -708,15 +708,17 @@
     "parti": "NPA-Révolutionnaires",
     "famille": "extreme-gauche",
     "statut": "declare",
+    "date_declaration": "2026-06-17",
     "etat_programme": "aucun-publie-2027",
     "couleur": "#9c2531",
     "site_officiel": null,
     "programme_url": null,
-    "note": "Conductrice de bus et militante syndicale à la CGT (LCP). Candidate désignée par le NPA-Révolutionnaires, formation issue de la scission du NPA ; l'AFP la décrit en octobre 2026 à la recherche des 500 parrainages. La date de sa désignation n'a pu être établie par une source de niveau 1 ou 2 : date_declaration reste vide. Citée parmi les candidats déclarés par Public Sénat et Toute l'Europe.",
+    "note": "Conductrice de bus et militante syndicale à la CGT (LCP). Candidate désignée par le NPA-Révolutionnaires, formation issue de la scission du NPA ; l'AFP la décrit en octobre 2026 à la recherche des 500 parrainages. Sa candidature est annoncée par un communiqué du NPA-Révolutionnaires du 17 juin 2026 : le comité politique national, réuni les 6 et 7 juin, a décidé de la présenter, avec le soutien de Gaël Quirante. Aucun site de campagne à son nom n'a été trouvé. Citée parmi les candidats déclarés par Public Sénat et Toute l'Europe.",
     "sources": [
       { "titre": "« On ne cherche pas un accord politique » : sur les routes, le NPA en quête de parrainages", "url": "https://www.lagazettefrance.fr/article/on-ne-cherche-pas-un-accord-politique-sur-les-routes-le-npa-en-quete-de-parrainages", "editeur": "AFP (reprise La Gazette France)", "type": "media", "consulte_le": "2026-12-14" },
       { "titre": "Présidentielle 2027 : Philippe Poutou renonce à se présenter et se range derrière Jean-Luc Mélenchon", "url": "https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc", "editeur": "LCP - Assemblée nationale", "type": "media", "consulte_le": "2026-11-09" },
-      { "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée, au milieu d'une multitude de candidats", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-09" }
+      { "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée, au milieu d'une multitude de candidats", "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats", "editeur": "Public Sénat", "type": "media", "consulte_le": "2026-11-09" },
+      { "titre": "Présidentielle 2027 : Selma Labib, une candidature ouvrière et révolutionnaire, soutenue par Gaël Quirante (communiqué du 17 juin 2026)", "url": "https://npa-revolutionnaires.org/wp-content/uploads/2026/06/260616_Communique-candidature-pour-site.pdf", "editeur": "NPA-Révolutionnaires (npa-revolutionnaires.org)", "type": "officiel", "consulte_le": "2026-12-21" }
     ]
   },
   {

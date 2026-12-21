@@ -1,0 +1,67 @@
+[
+  {
+    "id": "labib-salaires-01",
+    "candidat": "labib-selma",
+    "theme": "travail-salaires",
+    "titre": "400 euros de plus par mois et aucun revenu sous 2 000 euros net",
+    "resume": "Propose d'« augmenter les salaires et les pensions de 400 euros par mois pour tous et toutes », sans « un seul revenu sous les 2000 euros net », le brut et le « super-brut » augmentant en conséquence. Ne mentionne pas le SMIC ; présente ces revendications comme des objectifs à « imposer » par les luttes.",
+    "citation": "Il faut augmenter les salaires et les pensions de 400 euros par mois pour tous et toutes. Il ne faut pas un seul revenu sous les 2000 euros net.",
+    "chiffrage": "+400 € net par mois ; aucun revenu sous 2 000 € net (revendications annoncées par la candidate)",
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Intervention de Selma Labib à la fête de l'Humanité 2026", "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "editeur": "NPA-Révolutionnaires (npa-revolutionnaires.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "labib-travail-01",
+    "candidat": "labib-selma",
+    "theme": "travail-salaires",
+    "titre": "Interdire les licenciements",
+    "resume": "Appelle à la lutte « pour imposer l'interdiction des licenciements ».",
+    "citation": "pour imposer l'interdiction des licenciements",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Intervention de Selma Labib à la fête de l'Humanité 2026", "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "editeur": "NPA-Révolutionnaires (npa-revolutionnaires.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "labib-travail-02",
+    "candidat": "labib-selma",
+    "theme": "travail-salaires",
+    "titre": "Diminuer le temps de travail sans perte de salaire",
+    "resume": "Propose de « drastiquement diminuer le temps de travail sans perte de salaire » et de partager le travail « entre tous, sans perte de salaire, pour en finir avec le chômage ». Aucune durée hebdomadaire n'est chiffrée.",
+    "citation": "il faut drastiquement diminuer le temps de travail sans perte de salaire",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Intervention de Selma Labib à la fête de l'Humanité 2026", "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "editeur": "NPA-Révolutionnaires (npa-revolutionnaires.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "labib-immigration-01",
+    "candidat": "labib-selma",
+    "theme": "immigration",
+    "titre": "Liberté de circulation et d'installation, régularisation de tous les sans-papiers",
+    "resume": "Revendique la « liberté de circulation et d'installation » et la « régularisation de tous les sans-papiers ».",
+    "citation": "liberté de circulation et d'installation, régularisation de tous les sans-papiers !",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Intervention de Selma Labib à la fête de l'Humanité 2026", "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "editeur": "NPA-Révolutionnaires (npa-revolutionnaires.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  },
+  {
+    "id": "labib-defense-01",
+    "candidat": "labib-selma",
+    "theme": "defense",
+    "titre": "« Pas un euro pour les guerres impérialistes »",
+    "resume": "Déclare : « À bas le militarisme, pas un homme, pas une femme, pas un euro pour les guerres impérialistes ». Ne fixe aucun niveau de budget militaire.",
+    "citation": "À bas le militarisme, pas un homme, pas une femme, pas un euro pour les guerres impérialistes",
+    "chiffrage": null,
+    "statut_verification": "source-primaire",
+    "sources": [
+      { "titre": "Intervention de Selma Labib à la fête de l'Humanité 2026", "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "editeur": "NPA-Révolutionnaires (npa-revolutionnaires.org)", "type": "officiel", "consulte_le": "2026-12-21" }
+    ]
+  }
+]

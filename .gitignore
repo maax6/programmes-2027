@@ -3,3 +3,7 @@ social/out/
 
 .DS_Store
 node_modules/
+
+# Agrégat généré à partir de data/propositions/
+/data/propositions.json
+/_site/

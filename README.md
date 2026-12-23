@@ -38,14 +38,16 @@ Une case vide dans le comparateur signifie **« aucune position publique sourcé
 │   ├── meta.json           Métadonnées de l'élection et du projet
 │   ├── themes.json         Nomenclature des thèmes
 │   ├── candidats.json      Candidats déclarés, conditionnels, pressentis, retirés
-│   ├── propositions.json   Propositions sourcées, une entrée par mesure
+│   ├── propositions/       Sources JSON, une par candidat
+│   ├── propositions.json   Agrégat généré à partir des sources (ignoré par Git)
 │   └── clivages.json       Questions clés et positions documentées
 ├── scripts/
-│   └── validate.mjs        Validation d'intégrité des données (aucune dépendance)
+│   ├── validate.mjs        Validation d’intégrité des données
+│   └── build-site.mjs      Construction du site (aucune dépendance)
 └── .github/workflows/      Déploiement GitHub Pages + validation en intégration continue
 ```
 
-Aucun framework, aucun build, aucune dépendance npm. Le site est du HTML, du CSS et du JavaScript natif : il fonctionne tel quel sur GitHub Pages et survivra sans maintenance jusqu'au scrutin.
+Aucun framework ni dépendance npm. Seul le JSON des propositions est assemblé au build. Le site est du HTML, du CSS et du JavaScript natif : il fonctionne tel quel sur GitHub Pages et survivra sans maintenance jusqu'au scrutin.
 
 ---
 
@@ -54,6 +56,7 @@ Aucun framework, aucun build, aucune dépendance npm. Le site est du HTML, du CS
 ```bash
 git clone https://github.com/maax6/programmes-2027.git
 cd programmes-2027
+node scripts/build-propositions.mjs
 python3 -m http.server 8000
 # puis ouvrir http://localhost:8000
 ```
@@ -64,7 +67,11 @@ Valider les données après modification :
 
 ```bash
 node scripts/validate.mjs
+node --test scripts/*.test.mjs
+node scripts/build-site.mjs
 ```
+
+La CI construit et vérifie le site sur chaque PR. Sur main, elle publie le même artefact, puis compare le JSON public à son empreinte SHA-256. Aucun commit généré par la CI, aucune clé supplémentaire. Le contrôle réseau des liens est indépendant de la publication.
 
 ---
 
@@ -92,7 +99,7 @@ node scripts/validate.mjs
 `statut` : `declare` · `conditionnel` · `pressenti` · `retire`  
 `famille` : `extreme-gauche` · `gauche` · `centre` · `droite` · `extreme-droite` · `divers`
 
-### `propositions.json`
+### `propositions/<candidat>.json`
 
 ```json
 {

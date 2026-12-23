@@ -7,6 +7,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { chargerPropositions } from './propositions.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
@@ -31,29 +32,12 @@ const candidats = load('candidats');
    data/propositions/_index.json : la source de vérité est ce répertoire, pas
    l'agrégat data/propositions.json, qui n'est qu'un artefact reconstruit.
    Voir data/propositions/README.md. */
-const chargerPropositions = () => {
-  const index = (() => {
-    try {
-      return JSON.parse(readFileSync(join(ROOT, 'data', 'propositions', '_index.json'), 'utf8'));
-    } catch (e) {
-      err(`data/propositions/_index.json illisible ou JSON invalide : ${e.message}`);
-      return null;
-    }
-  })();
-  if (!Array.isArray(index)) return null;
-  const out = [];
-  for (const nom of index) {
-    try {
-      const lot = JSON.parse(readFileSync(join(ROOT, 'data', 'propositions', `${nom}.json`), 'utf8'));
-      if (!Array.isArray(lot)) { err(`data/propositions/${nom}.json : tableau attendu`); continue; }
-      out.push(...lot);
-    } catch (e) {
-      err(`data/propositions/${nom}.json illisible ou JSON invalide : ${e.message}`);
-    }
-  }
-  return out;
-};
-const propositions = chargerPropositions();
+let propositions;
+try {
+  propositions = chargerPropositions(ROOT).propositions;
+} catch (e) {
+  err(`Propositions : ${e.message}`);
+}
 const clivages = load('clivages');
 
 if (errors.length) {

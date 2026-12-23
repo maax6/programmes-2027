@@ -1,57 +1,78 @@
-name: Déploiement GitHub Pages
+name: Validation et publication GitHub Pages
 
 on:
   push:
+    branches: [main]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# Un seul déploiement à la fois, mais on n'interrompt jamais celui qui est en
-# cours : les runs déclenchés entre-temps sont mis en file d'attente.
+# Ne jamais interrompre un déploiement en cours. Seul le dernier run en
+# attente est conservé par GitHub : publier l'état le plus récent suffit.
+# Les PR disposent d'un groupe distinct et ne publient jamais.
 concurrency:
-  group: pages
+  group: ${{ github.ref == 'refs/heads/main' && 'pages' || format('pages-{0}', github.ref) }}
   cancel-in-progress: false
 
 jobs:
-  validate:
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      propositions_sha256: ${{ steps.digest.outputs.sha256 }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v5
         with:
-          node-version: '20'
-      - run: node scripts/validate.mjs
+          node-version: '22'
+      - name: Tester le pipeline
+        run: node --test scripts/*.test.mjs
+      - name: Valider et assembler le site
+        run: node scripts/build-site.mjs
+      - name: Empreinte du JSON à publier
+        id: digest
+        run: echo "sha256=$(sha256sum _site/data/propositions.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: _site
 
   deploy:
-    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v5
-
-      # Le site publié se limite à ce qu'il sert. Les sources de données
-      # (scripts/, social/) et l'historique git restent hors de l'artefact.
-      - name: Assembler le site
-        run: |
-          mkdir -p _site
-          cp index.html _site/
-          cp .nojekyll _site/
-          cp -r assets _site/
-          cp -r data _site/
-          echo "Contenu publié :"
-          find _site -type f | sort
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Vérifier le JSON servi par Pages
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED: ${{ needs.build.outputs.propositions_sha256 }}
+        run: |
+          set -euo pipefail
+          for i in {1..12}; do
+            if curl -fsSL --connect-timeout 10 --max-time 25 \
+              "${PAGE_URL%/}/data/propositions.json?ci=${GITHUB_SHA}-${i}" -o "$RUNNER_TEMP/live-propositions.json"; then
+              actual="$(sha256sum "$RUNNER_TEMP/live-propositions.json" | cut -d ' ' -f 1)"
+              if [ "$actual" = "$EXPECTED" ]; then
+                echo "JSON public identique à l'artefact : $actual"
+                exit 0
+              fi
+              echo "JSON public encore différent (tentative $i) : $actual"
+            fi
+            sleep 10
+          done
+          echo "::error::Le JSON servi par Pages ne correspond pas à l'artefact validé."
+          exit 1

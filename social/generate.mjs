@@ -21,6 +21,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { chargerPropositions } from '../scripts/propositions.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'social', 'out');
@@ -132,7 +133,7 @@ const write = (dir, name, svg) => {
 const meta = data('meta');
 const themes = data('themes');
 const candidats = data('candidats');
-const propositions = data('propositions');
+const { propositions } = chargerPropositions(ROOT);
 const clivages = data('clivages');
 
 const cand = (id) => candidats.find((c) => c.id === id);

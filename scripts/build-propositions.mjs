@@ -15,38 +15,13 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { chargerPropositions } from './propositions.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = join(ROOT, 'data', 'propositions');
 const CIBLE = join(ROOT, 'data', 'propositions.json');
 const CHECK = process.argv.includes('--check');
 
-const index = JSON.parse(readFileSync(join(DIR, '_index.json'), 'utf8'));
-if (!Array.isArray(index)) {
-  console.error('data/propositions/_index.json : tableau de noms attendu');
-  process.exit(1);
-}
-
-const tout = [];
-for (const nom of index) {
-  const chemin = join(DIR, `${nom}.json`);
-  if (!existsSync(chemin)) {
-    console.error(`data/propositions/${nom}.json est listé dans _index.json mais absent`);
-    process.exit(1);
-  }
-  const lot = JSON.parse(readFileSync(chemin, 'utf8'));
-  if (!Array.isArray(lot)) {
-    console.error(`data/propositions/${nom}.json : tableau attendu`);
-    process.exit(1);
-  }
-  for (const p of lot) {
-    if (p.candidat !== nom) {
-      console.error(`data/propositions/${nom}.json : l'entrée « ${p.id} » appartient à « ${p.candidat} »`);
-      process.exit(1);
-    }
-  }
-  tout.push(...lot);
-}
+const { index, propositions: tout } = chargerPropositions(ROOT);
 
 const rendu = JSON.stringify(tout, null, 2) + '\n';
 
@@ -58,7 +33,7 @@ if (CHECK) {
   }
   console.error('\n✖ data/propositions.json ne correspond pas aux fichiers par candidat.');
   console.error('  L\'agrégat est un artefact : ne le modifiez pas à la main.');
-  console.error('  Lancez « node scripts/build-propositions.mjs » et commitez le résultat.\n');
+  console.error('  Lancez « node scripts/build-propositions.mjs » pour le régénérer.\n');
   process.exit(1);
 }
 

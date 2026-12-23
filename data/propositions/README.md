@@ -17,17 +17,19 @@ limite le diff aux candidats qui ont bougé.
 
 ## L'agrégat
 
-`data/propositions.json` existe toujours, mais c'est un **artefact**. Il est
-lu par `assets/app.js` et `social/generate.mjs`, qui ont besoin d'un seul
-appel. Il est reconstruit et commité par le workflow
-`.github/workflows/aggregat.yml` à chaque modification de ce répertoire.
+`data/propositions.json` est un **artefact ignoré par Git**. Le front le lit
+en un seul appel. La CI le construit, valide son contenu contre les sources
+et le publie dans le même workflow Pages, sans commit automatique.
+Les scripts de validation, de contrôle des liens et de génération de visuels
+lisent directement les sources par candidat.
 
-**Ne le modifiez jamais à la main.** Toute édition manuelle sera écrasée à
-la prochaine exécution. Pour vérifier qu'il est à jour :
+Pour servir le site localement après un clone ou une modification :
 
-```
+```bash
+node scripts/build-propositions.mjs
 node scripts/build-propositions.mjs --check
 ```
 
-`scripts/validate.mjs` lit les fichiers par candidat, pas l'agrégat : la
-validation porte donc toujours sur la source.
+Pour reconstruire exactement l'artefact de déploiement :
+`node scripts/build-site.mjs` (sortie `_site/`).
+Ne modifiez jamais l'agrégat à la main.

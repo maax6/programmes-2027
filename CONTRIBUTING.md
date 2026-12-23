@@ -27,7 +27,7 @@ Les sites agrégateurs de programmes et les encyclopédies collaboratives ne son
 ## Ajouter une proposition
 
 1. Trouvez le document source officiel.
-2. Ajoutez une entrée dans `data/propositions.json` :
+2. Ajoutez une entrée dans `data/propositions/<candidat>.json` (et le candidat dans `_index.json` si nécessaire). Ne modifiez pas l’agrégat généré. Exemple :
 
 ```json
 {

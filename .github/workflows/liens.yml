@@ -1,10 +1,5 @@
 name: Contrôle des liens
 
-# La passe de veille automatisée ne peut pas contrôler ses propres sources :
-# son outil de récupération de pages n'accepte que les URL déjà rencontrées
-# dans la conversation. La CI n'a pas cette restriction, c'est donc ici que
-# le contrôle est effectué. Voir MISE-A-JOUR.md, section « Automatisation ».
-
 on:
   schedule:
     - cron: '0 6 * * 1'
@@ -12,16 +7,30 @@ on:
   push:
     branches: [main]
     paths:
-      - 'data/**.json'
+      - 'data/**/*.json'
       - 'scripts/check-links.mjs'
+      - 'scripts/link-check-lib.mjs'
+      - 'scripts/propositions.mjs'
+      - '.github/workflows/liens.yml'
+
+permissions:
+  contents: read
+
+# Évite d'envoyer plusieurs vagues de requêtes aux mêmes sites à chaque
+# série de commits. Le contrôle n'écrit jamais dans le dépôt.
+concurrency:
+  group: liens
+  cancel-in-progress: true
 
 jobs:
   liens:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - name: Liens des sources
+      - name: Liens des sources (lecture du corpus courant)
         run: node scripts/check-links.mjs

@@ -208,9 +208,14 @@ Le mainteneur conteste par `git revert`, ou en le disant. Il n'a rien à valider
 
 La passe de veille **ne peut pas** contrôler ses propres sources : son outil de récupération de pages n'accepte que les URL déjà rencontrées dans la conversation ou dans un résultat de recherche, et refuse celles lues depuis `data/*.json`. Ce n'est pas une panne, c'est une limite structurelle constatée les 19 et 27 août 2026.
 
-Le contrôle est donc délégué à la CI, qui n'a pas cette restriction : `scripts/check-links.mjs`, exécuté par `.github/workflows/liens.yml` chaque lundi à 6 h et à chaque modification de `data/`. Le script échoue sur les liens morts (404, 410, autres 4xx, 5xx, domaine introuvable, délai dépassé). Il liste sans échouer les redirections et les refus (401, 403, 429, connexion coupée) : beaucoup de sites de presse bloquent les adresses des runners GitHub alors que la page existe, ce qui rendait le workflow rouge à chaque exécution entre fin novembre et le 14 décembre 2026. Chaque refus est à ouvrir dans un navigateur ; s'il ne s'affiche pas, il se traite comme un lien mort. Le script et détecte le cas où l'absence totale de réponse trahit un réseau bloqué plutôt que des liens morts.
+Le contrôle est délégué à la CI : `scripts/check-links.mjs`, exécuté par `.github/workflows/liens.yml` chaque lundi à 6 h UTC et aux modifications des données. Il lit directement les fichiers par candidat listés dans `data/propositions/_index.json`. Les HTTP 4xx invalides (hors refus et 408) sont confirmés par GET et bloquent le contrôle ; les refus 401/403/429 sont distingués. Les erreurs temporaires (timeout, DNS, HTTP 5xx) font l'objet de tentatives puis d'une alerte « incertain » si elles persistent. Une panne totale du contrôle reste bloquante. Les redirections et les refus doivent être vérifiés manuellement : un statut HTTP ne prouve pas l'exactitude éditoriale d'une source.
 
-Ne jamais conclure d'une exécution locale que des liens sont morts : seul le résultat de la CI fait foi. **Le rapport du workflow doit être relevé à chaque passe** — il ne l'a pas été les 31 août et 5 septembre 2026, ni le 26 octobre : l'outil GitHub de la passe n'expose pas les exécutions de workflow. Tant que ce point n'est pas réglé, le rapport est à lire à la main dans l'onglet Actions.
+**Le rapport du workflow doit être relevé à chaque passe** dans l'onglet Actions, sans assimiler un timeout à une source disparue.
+
+### Publication
+
+L'agrégat `data/propositions.json` n'est plus commité. Seuls les fichiers par candidat font foi. Le workflow `.github/workflows/pages.yml` construit et valide l'artefact à partir d'un seul checkout, puis publie uniquement depuis main. Il vérifie ensuite l'empreinte du JSON servi par Pages. La CI ne pousse aucun commit. Pour les visuels sociaux, le générateur lit lui aussi les fichiers sources, sans dépendre de l'agrégat.
+
 
 ---
 
